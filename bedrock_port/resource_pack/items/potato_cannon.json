@@ -1,0 +1,12 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:potato_cannon",
+      "category": "items"
+    },
+    "components": {
+      "minecraft:icon": "potato_cannon"
+    }
+  }
+}

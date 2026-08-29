@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:brown_seat"
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "missing_texture",
+          "render_method": "alpha_test"
+        }
+      }
+    }
+  }
+}

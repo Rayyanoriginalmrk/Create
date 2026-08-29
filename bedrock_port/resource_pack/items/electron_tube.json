@@ -1,0 +1,12 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:electron_tube",
+      "category": "items"
+    },
+    "components": {
+      "minecraft:icon": "electron_tube"
+    }
+  }
+}

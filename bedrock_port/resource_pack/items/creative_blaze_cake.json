@@ -1,0 +1,12 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:creative_blaze_cake",
+      "category": "items"
+    },
+    "components": {
+      "minecraft:icon": "creative_blaze_cake"
+    }
+  }
+}
