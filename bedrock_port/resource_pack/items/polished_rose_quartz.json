@@ -1,0 +1,12 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:polished_rose_quartz",
+      "category": "items"
+    },
+    "components": {
+      "minecraft:icon": "polished_rose_quartz"
+    }
+  }
+}
