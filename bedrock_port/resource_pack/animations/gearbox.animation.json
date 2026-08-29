@@ -1,0 +1,16 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.gearbox.rotate": {
+      "loop": true,
+      "bones": {
+        "shaft_x": {
+          "rotation": ["query.life_time * query.property('create:speed') * 10", 0, 0]
+        },
+        "shaft_z": {
+          "rotation": [0, 0, "query.life_time * query.property('create:speed') * -10"] // Opposite rotation for gearbox
+        }
+      }
+    }
+  }
+}

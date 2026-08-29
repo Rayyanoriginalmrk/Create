@@ -33,6 +33,13 @@
         "distance_to_players": 64
       },
       "minecraft:custom_components": ["create:kinetic_dummy_tick"]
+    },
+    "properties": {
+      "create:speed": {
+        "type": "float",
+        "default": 0.0,
+        "client_sync": true
+      }
     }
   }
 }

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.1.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "create:cogwheel_dummy",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/blocks/cogwheel"
+      },
+      "geometry": {
+        "default": "geometry.cogwheel"
+      },
+      "scripts": {
+        "animate": [
+          "rotate_y"
+        ]
+      },
+      "animations": {
+        "rotate_y": "animation.kinetic.rotate_y"
+      },
+      "render_controllers": [
+        "controller.render.kinetic_dummy"
+      ]
+    }
+  }
+}

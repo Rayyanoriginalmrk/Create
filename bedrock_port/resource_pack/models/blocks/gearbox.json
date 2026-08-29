@@ -1,0 +1,71 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": {
+    "description": {
+      "identifier": "geometry.gearbox",
+      "texture_width": 16,
+      "texture_height": 16,
+      "visible_bounds_width": 2,
+      "visible_bounds_height": 2,
+      "visible_bounds_offset": [0, 0.5, 0]
+    },
+    "bones": [
+      {
+        "name": "bone",
+        "pivot": [0, 8, 0],
+        "cubes": [
+          {
+            "origin": [-8, 0, -8],
+            "size": [16, 16, 16],
+            "uv": {
+              "north": {"uv": [0, 0], "uv_size": [16, 16]},
+              "east": {"uv": [0, 0], "uv_size": [16, 16]},
+              "south": {"uv": [0, 0], "uv_size": [16, 16]},
+              "west": {"uv": [0, 0], "uv_size": [16, 16]},
+              "up": {"uv": [0, 0], "uv_size": [16, 16]}, // uses gearbox_top material instance
+              "down": {"uv": [0, 0], "uv_size": [16, 16]} // uses gearbox_top material instance
+            }
+          }
+        ]
+      },
+      {
+        "name": "shaft_x",
+        "pivot": [0, 8, 0],
+        "parent": "bone",
+        "cubes": [
+          {
+            "origin": [-10, 6, -2],
+            "size": [20, 4, 4],
+            "uv": {
+              "north": {"uv": [6, 0], "uv_size": [4, 16]}, // simplified mapping
+              "east": {"uv": [6, 6], "uv_size": [4, 4]},
+              "south": {"uv": [6, 0], "uv_size": [4, 16]},
+              "west": {"uv": [6, 6], "uv_size": [4, 4]},
+              "up": {"uv": [6, 0], "uv_size": [4, 16]},
+              "down": {"uv": [6, 0], "uv_size": [4, 16]}
+            }
+          }
+        ]
+      },
+      {
+        "name": "shaft_z",
+        "pivot": [0, 8, 0],
+        "parent": "bone",
+        "cubes": [
+          {
+            "origin": [-2, 6, -10],
+            "size": [4, 4, 20],
+            "uv": {
+              "north": {"uv": [6, 6], "uv_size": [4, 4]},
+              "east": {"uv": [6, 0], "uv_size": [4, 16]},
+              "south": {"uv": [6, 6], "uv_size": [4, 4]},
+              "west": {"uv": [6, 0], "uv_size": [4, 16]},
+              "up": {"uv": [6, 0], "uv_size": [4, 16]},
+              "down": {"uv": [6, 0], "uv_size": [4, 16]}
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

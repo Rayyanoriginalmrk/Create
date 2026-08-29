@@ -1,0 +1,66 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:encased_fan",
+      "states": {
+        "create:facing": [0, 1, 2, 3, 4, 5]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.encased_fan_casing",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "fan_side",
+          "render_method": "alpha_test"
+        },
+        "up": {
+          "texture": "andesite_funnel_frame",
+          "render_method": "alpha_test"
+        },
+        "down": {
+          "texture": "andesite_funnel_frame",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [-8, -8, -8],
+        "size": [16, 16, 16]
+      },
+      "minecraft:selection_box": {
+        "origin": [-8, -8, -8],
+        "size": [16, 16, 16]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.0
+      },
+      "minecraft:custom_components": ["create:directional_placement", "create:encased_fan_tick"]
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:facing') == 0",
+        "components": { "minecraft:transformation": { "rotation": [180, 0, 0] } }
+      },
+      {
+        "condition": "q.block_state('create:facing') == 1",
+        "components": { "minecraft:transformation": { "rotation": [0, 0, 0] } }
+      },
+      {
+        "condition": "q.block_state('create:facing') == 2",
+        "components": { "minecraft:transformation": { "rotation": [90, 0, 0] } }
+      },
+      {
+        "condition": "q.block_state('create:facing') == 3",
+        "components": { "minecraft:transformation": { "rotation": [-90, 0, 0] } }
+      },
+      {
+        "condition": "q.block_state('create:facing') == 4",
+        "components": { "minecraft:transformation": { "rotation": [0, 0, -90] } }
+      },
+      {
+        "condition": "q.block_state('create:facing') == 5",
+        "components": { "minecraft:transformation": { "rotation": [0, 0, 90] } }
+      }
+    ]
+  }
+}

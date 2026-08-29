@@ -1,0 +1,13 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.encased_fan.rotate": {
+      "loop": true,
+      "bones": {
+        "bone": {
+          "rotation": [0, "query.life_time * query.property('create:speed') * 10", 0]
+        }
+      }
+    }
+  }
+}

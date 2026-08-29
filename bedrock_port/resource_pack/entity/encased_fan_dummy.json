@@ -1,0 +1,28 @@
+{
+  "format_version": "1.1.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "create:encased_fan_dummy",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/blocks/fan_blades"
+      },
+      "geometry": {
+        "default": "geometry.encased_fan_propeller"
+      },
+      "scripts": {
+        "animate": [
+          "rotate"
+        ]
+      },
+      "animations": {
+        "rotate": "animation.encased_fan.rotate"
+      },
+      "render_controllers": [
+        "controller.render.kinetic_dummy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.hand_crank.rotate": {
+      "loop": true,
+      "bones": {
+        "handle": {
+          "rotation": [0, "query.life_time * query.property('create:speed') * 10", 0]
+        }
+      }
+    }
+  }
+}

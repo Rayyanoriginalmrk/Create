@@ -1,0 +1,58 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:large_cogwheel",
+      "states": {
+        "create:axis": [0, 1, 2]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.empty",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "large_cogwheel",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [-16, 2, -16],
+        "size": [32, 12, 32]
+      },
+      "minecraft:selection_box": {
+        "origin": [-16, 2, -16],
+        "size": [32, 12, 32]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.0
+      },
+      "minecraft:custom_components": ["create:kinetic_placement"]
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:axis') == 0",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 0, 90] },
+          "minecraft:collision_box": { "origin": [-8, -8, -8], "size": [16, 32, 32] },
+          "minecraft:selection_box": { "origin": [-8, -8, -8], "size": [16, 32, 32] }
+        }
+      },
+      {
+        "condition": "q.block_state('create:axis') == 1",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 0, 0] },
+          "minecraft:collision_box": { "origin": [-16, 2, -16], "size": [32, 12, 32] },
+          "minecraft:selection_box": { "origin": [-16, 2, -16], "size": [32, 12, 32] }
+        }
+      },
+      {
+        "condition": "q.block_state('create:axis') == 2",
+        "components": {
+          "minecraft:transformation": { "rotation": [90, 0, 0] },
+          "minecraft:collision_box": { "origin": [-8, -8, -8], "size": [32, 32, 16] },
+          "minecraft:selection_box": { "origin": [-8, -8, -8], "size": [32, 32, 16] }
+        }
+      }
+    ]
+  }
+}

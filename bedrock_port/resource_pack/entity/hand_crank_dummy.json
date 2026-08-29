@@ -1,0 +1,28 @@
+{
+  "format_version": "1.1.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "create:hand_crank_dummy",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/blocks/axis" // Using axis as a placeholder/composite for hand crank
+      },
+      "geometry": {
+        "default": "geometry.hand_crank"
+      },
+      "scripts": {
+        "animate": [
+          "rotate"
+        ]
+      },
+      "animations": {
+        "rotate": "animation.hand_crank.rotate"
+      },
+      "render_controllers": [
+        "controller.render.kinetic_dummy"
+      ]
+    }
+  }
+}

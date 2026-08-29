@@ -26,7 +26,7 @@
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 1.0
       },
-      "minecraft:custom_components": ["create:shaft_placement"]
+      "minecraft:custom_components": ["create:kinetic_placement"]
     },
     "events": {
       "create:set_x": { "set_block_state": { "create:axis": 0 } },

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.1.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "create:gearbox_dummy",
+      "materials": {
+        "default": "entity_alphatest",
+        "up": "entity_alphatest",
+        "down": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/blocks/gearbox",
+        "up": "textures/blocks/gearbox_top",
+        "down": "textures/blocks/gearbox_top"
+      },
+      "geometry": {
+        "default": "geometry.gearbox"
+      },
+      "scripts": {
+        "animate": [
+          "rotate"
+        ]
+      },
+      "animations": {
+        "rotate": "animation.gearbox.rotate"
+      },
+      "render_controllers": [
+        "controller.render.kinetic_dummy" // We'll need a specialized one if we use up/down textures directly on entity instead of geometry material arrays. For simplicity, we assume generic dummy can handle arrays or we rely on block rendering for static parts.
+      ]
+    }
+  }
+}

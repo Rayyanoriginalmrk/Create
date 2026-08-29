@@ -1,0 +1,28 @@
+{
+  "format_version": "1.1.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "create:water_wheel_dummy",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/blocks/waterwheel_metal"
+      },
+      "geometry": {
+        "default": "geometry.water_wheel"
+      },
+      "scripts": {
+        "animate": [
+          "rotate"
+        ]
+      },
+      "animations": {
+        "rotate": "animation.water_wheel.rotate"
+      },
+      "render_controllers": [
+        "controller.render.kinetic_dummy"
+      ]
+    }
+  }
+}

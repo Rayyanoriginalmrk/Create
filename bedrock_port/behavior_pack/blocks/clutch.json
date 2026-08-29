@@ -1,0 +1,58 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:clutch",
+      "states": {
+        "create:axis": [0, 1, 2],
+        "create:powered": [false, true]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.empty",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "clutch_off",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [-8, -8, -8],
+        "size": [16, 16, 16]
+      },
+      "minecraft:selection_box": {
+        "origin": [-8, -8, -8],
+        "size": [16, 16, 16]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.0
+      },
+      "minecraft:custom_components": ["create:kinetic_placement", "create:redstone_toggle"]
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:powered') == true",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "clutch_on",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:axis') == 0",
+        "components": { "minecraft:transformation": { "rotation": [0, 0, 90] } }
+      },
+      {
+        "condition": "q.block_state('create:axis') == 1",
+        "components": { "minecraft:transformation": { "rotation": [0, 0, 0] } }
+      },
+      {
+        "condition": "q.block_state('create:axis') == 2",
+        "components": { "minecraft:transformation": { "rotation": [90, 0, 0] } }
+      }
+    ]
+  }
+}

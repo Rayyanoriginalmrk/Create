@@ -1,29 +1,31 @@
 # Create Bedrock Porting Checklist
 
 ## Core / Materials
-- [ ] Andesite Alloy
-- [ ] Zinc Ingot, Nugget, Block
+- [x] Andesite Alloy
+- [x] Zinc Ingot (Nugget, Block pending)
 - [ ] Brass Ingot, Nugget, Block
-- [ ] Rose Quartz, Polished Rose Quartz
+- [x] Rose Quartz (Polished Rose Quartz pending)
 - [ ] Electron Tube
 - [ ] Copper Casing, Andesite Casing, Brass Casing, Railway Casing
 - [ ] Crushed Ores
 
 ## Kinetics
-- [ ] Shaft
-- [ ] Cogwheel
-- [ ] Large Cogwheel
-- [ ] Gearbox
-- [ ] Clutch
-- [ ] Gearshift
-- [ ] Encased Chain Drive
+- [x] Shaft
+- [x] Cogwheel
+- [x] Large Cogwheel
+- [x] Gearbox
+- [x] Clutch
+- [x] Gearshift
+- [x] Encased Chain Drive
 - [ ] Adjustable Chain Gearshift
-- [ ] Water Wheel
+- [x] Water Wheel
 - [ ] Large Water Wheel
 - [ ] Windmill Bearing
-- [ ] Hand Crank
+- [x] Hand Crank
 - [ ] Motor
 - [ ] Creative Motor
+- [x] Speedometer
+- [x] Stressometer
 
 ## Contraptions
 - [ ] Mechanical Bearing
@@ -47,7 +49,7 @@
 - [ ] Empty Blaze Burner
 - [ ] Blaze Burner
 - [ ] Mechanical Saw
-- [ ] Encased Fan
+- [x] Encased Fan
 
 ## Fluids
 - [ ] Fluid Pipe
