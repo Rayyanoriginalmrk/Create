@@ -1,0 +1,4 @@
+item.create:andesite_alloy.name=Andesite Alloy
+item.create:zinc_ingot.name=Zinc Ingot
+item.create:rose_quartz.name=Rose Quartz
+itemGroup.name.create=Create

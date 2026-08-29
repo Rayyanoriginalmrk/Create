@@ -1,0 +1,33 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Create Bedrock BP",
+    "description": "Behavior Pack for Create Bedrock Port",
+    "uuid": "fd8ac3fb-0680-477b-b90d-49eb3c89df51",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "29fb7a55-62c4-4522-a03d-4d87b848cfb1",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "uuid": "9ffe8b1a-4b83-4fb1-be66-19160e1af7e5",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "bb47f434-5b16-4a07-8793-bcfeb26e2b97",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.10.0"
+    }
+  ]
+}

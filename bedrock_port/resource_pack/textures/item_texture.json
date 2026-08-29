@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "Create Bedrock RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "andesite_alloy": {
+      "textures": "textures/items/andesite_alloy"
+    },
+    "zinc_ingot": {
+      "textures": "textures/items/zinc_ingot"
+    },
+    "rose_quartz": {
+      "textures": "textures/items/rose_quartz"
+    }
+  }
+}
