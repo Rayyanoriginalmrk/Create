@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Create Bedrock RP",
+    "description": "Resource Pack for Create Bedrock Port",
+    "uuid": "bb47f434-5b16-4a07-8793-bcfeb26e2b97",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ffbf9fd2-b4c0-45b7-8076-bf1e3e25dbf6",
+      "version": [1, 0, 0]
+    }
+  ]
+}

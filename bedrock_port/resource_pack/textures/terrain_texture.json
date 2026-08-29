@@ -1,0 +1,14 @@
+{
+  "resource_pack_name": "Create Bedrock RP",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "axis": {
+      "textures": "textures/blocks/axis"
+    },
+    "axis_top": {
+      "textures": "textures/blocks/axis_top"
+    }
+  }
+}
